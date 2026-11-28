@@ -15,6 +15,7 @@ description: "What one import to Cardigan can hold, what Cardigan refuses, and t
 - People on a card must already be members. You cannot invite anyone.
 - You cannot share a board, make a dashboard or make a rule in what you send now. Do not promise them in the chat. Offer one at a later update, when it fits.
 - Nothing is on a board until the person approves it in Cardigan. They cannot approve a new workspace from the chat.
+- A person who signed up on their own can have a workspace drafted only after they confirm their email address. You cannot see whether they have, so do not ask. If Cardigan refuses `workspace.create` because their address is not confirmed, send nothing more. Tell them in one message to press Confirm my address in Cardigan's email, or Send again in the notice on any Cardigan page, and to say when they have. Then send the same layout again, with no new questions.
 - A board's custom AI instructions are four short lines, and the person's own instructions are two. Together a board's lines hold at most 350 words.
 - The hourly check runs every hour inside the days and hours the person chooses. Shorter hours give fewer checks.
 - Team only hides a card from people outside the workspace, such as a guest. It hides nothing from a teammate. Which teammates can open a board is set for each board, by the person, after they approve.
@@ -28,7 +29,7 @@ Projects, columns, cards, due dates, labels, custom fields, milestones, checklis
 Send what you built with propose_additions, in this order. Leave out what you do not use.
 
 1. **Each workspace:** `workspace.create`, alone in its draft, with its `name` and a `from`: what you read, in a few words ("14 emails and 6 meetings"). Put your one line on who this is set up for in the draft's `summary`. The answer gives back the new `workspaceId`. The workspaces of one send are approved together, in one approval.
-2. **Each board:** `board.from_file`, one board a draft, with that `workspaceId` and a `file` in the shape below. Send the boards straight after their workspace, without waiting for a go-ahead. The person approves a workspace and its boards together, in Cardigan.
+2. **Each board:** `board.from_file`, with that `workspaceId` and a `file` in the shape below. Send the boards straight after their workspace, without waiting for a go-ahead. Cardigan adds each board to its workspace's draft, so the person approves a workspace and its boards in one approval, in Cardigan.
 3. **The person's own part:** `person` on the first `workspace.create`, with `howIWork`, `askFirst` ("Nothing yet" when they gave none), `approval` (`review`, `big` or `full`) and `hourlyCheck` (`{ "days": "weekdays", "from": "08:00", "to": "18:00" }`; leave it out when you cannot run it). Each line holds at most 300 characters. They are saved when the person approves.
 
 ```json
@@ -65,4 +66,4 @@ For a person who joined a workspace someone else runs, send no workspaces. Send 
 
 For a person who already has boards in Cardigan, make nothing twice. Send changes to what is there, beside or in place of new workspaces: one propose_changes draft for each workspace, each change with a `why`. fetch "kinds:<board id>" lists every kind of change with its fields.
 
-<!-- guide version 7288b39bc3 -->
+<!-- guide version 9bfbc26ceb -->

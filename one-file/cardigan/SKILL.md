@@ -115,7 +115,7 @@ Read guide:setting-up-cardigan first. It holds the rules of thumb, what done loo
    - "Shall I check Cardigan every hour on weekdays, 8:00 to 18:00?" Ask this only if you can run a scheduled task. Say in a few words what the check does for them. If they want fewer checks, such as once each morning, offer shorter hours, such as 8:00 to 9:00. Set the check up in this chat. Never leave it for after they approve.
 6. **Pick the guides that fit.** Open the framework guide for their kind of customer, if one fits, and the pattern guide for each area of work they have.
 7. **Build first, then show exactly what you built.** Write what you will send to Cardigan before you show anything. Then show the person all of it: one line on who you set this up for, written fresh for this person, then every workspace, board, project, column, field, label and milestone, each with one reason in their words, and the true counts of boards and cards. Send nothing they have not seen. Ask whether to send it. If they want a change, change it here and show only what changed. For a person who writes one line at a time, show the layout as a short list: one line for each workspace and board with its reason in a few words, and the counts. Show it once. Do not repeat the counts or the layout in later messages. Once they say yes, change nothing, and send in your very next message. If you find you must change something, show the change and ask again.
-8. **Send once.** What you send holds the workspaces, boards and cards, the custom AI instructions for each board, the person's own instructions, the two settings choices and your one-line summary. Send each workspace with propose_additions and `workspace.create`, alone in its draft; the first carries the person's own part in `person`. Then send each of its boards with propose_additions and `board.from_file`, one board a draft, with the `workspaceId` the workspace gave back, straight after the workspace and without waiting for a go-ahead. guide:cardigan-limits gives the fields. Every card and every checklist step comes from their real work and says where it came from. Never invent work, and never add an empty placeholder. A card is a piece of work this person does. A meeting on a calendar is not a card by itself. If you cannot tell what they owe before or after it, ask or leave it out. Never make up a follow-up. Stay inside Cardigan's limits. If their work does not fit, say what you left out and why.
+8. **Send once.** What you send holds the workspaces, boards and cards, the custom AI instructions for each board, the person's own instructions, the two settings choices and your one-line summary. Send each workspace with propose_additions and `workspace.create`, alone in its draft; the first carries the person's own part in `person`. Then send each board with `board.from_file` and the `workspaceId` the workspace gave back, straight after the workspace and without waiting for a go-ahead. guide:cardigan-limits gives the fields and what to do if a workspace is refused. Every card and every checklist step comes from their real work and says where it came from. Never invent work, and never add an empty placeholder. A card is a piece of work this person does. A meeting on a calendar is not a card by itself. If you cannot tell what they owe before or after it, ask or leave it out. Never make up a follow-up. Stay inside Cardigan's limits. If their work does not fit, say what you left out and why.
 9. **Close, in the message that sends.** Say "sent" only when you have sent. Count from what you sent, and say those numbers. Say whether the hourly check is on. Say what is left for them in Cardigan: approve the boards, check the two settings and review the AI instructions. It is one visit of a few minutes. Promise nothing for after they approve: anything Cardigan cannot take now, you offer at a later update, without asking them to come back.
 
 ## The two sets of instructions
@@ -149,7 +149,7 @@ Fill in these lines, and write nothing outside them.
 - Tie nothing you will do to a day of the week.
 - Use each part you can give a reason for, and leave the rest out. A milestone that repeats a card's due date is not a reason.
 
-<!-- guide version 55ae62fa7a -->
+<!-- guide version 8f12252f78 -->
 
 # guide:setting-up-cardigan
 
@@ -294,6 +294,7 @@ When to use it: What one import to Cardigan can hold, what Cardigan refuses, and
 - People on a card must already be members. You cannot invite anyone.
 - You cannot share a board, make a dashboard or make a rule in what you send now. Do not promise them in the chat. Offer one at a later update, when it fits.
 - Nothing is on a board until the person approves it in Cardigan. They cannot approve a new workspace from the chat.
+- A person who signed up on their own can have a workspace drafted only after they confirm their email address. You cannot see whether they have, so do not ask. If Cardigan refuses `workspace.create` because their address is not confirmed, send nothing more. Tell them in one message to press Confirm my address in Cardigan's email, or Send again in the notice on any Cardigan page, and to say when they have. Then send the same layout again, with no new questions.
 - A board's custom AI instructions are four short lines, and the person's own instructions are two. Together a board's lines hold at most 350 words.
 - The hourly check runs every hour inside the days and hours the person chooses. Shorter hours give fewer checks.
 - Team only hides a card from people outside the workspace, such as a guest. It hides nothing from a teammate. Which teammates can open a board is set for each board, by the person, after they approve.
@@ -307,7 +308,7 @@ Projects, columns, cards, due dates, labels, custom fields, milestones, checklis
 Send what you built with propose_additions, in this order. Leave out what you do not use.
 
 1. **Each workspace:** `workspace.create`, alone in its draft, with its `name` and a `from`: what you read, in a few words ("14 emails and 6 meetings"). Put your one line on who this is set up for in the draft's `summary`. The answer gives back the new `workspaceId`. The workspaces of one send are approved together, in one approval.
-2. **Each board:** `board.from_file`, one board a draft, with that `workspaceId` and a `file` in the shape below. Send the boards straight after their workspace, without waiting for a go-ahead. The person approves a workspace and its boards together, in Cardigan.
+2. **Each board:** `board.from_file`, with that `workspaceId` and a `file` in the shape below. Send the boards straight after their workspace, without waiting for a go-ahead. Cardigan adds each board to its workspace's draft, so the person approves a workspace and its boards in one approval, in Cardigan.
 3. **The person's own part:** `person` on the first `workspace.create`, with `howIWork`, `askFirst` ("Nothing yet" when they gave none), `approval` (`review`, `big` or `full`) and `hourlyCheck` (`{ "days": "weekdays", "from": "08:00", "to": "18:00" }`; leave it out when you cannot run it). Each line holds at most 300 characters. They are saved when the person approves.
 
 ```json
@@ -344,7 +345,7 @@ For a person who joined a workspace someone else runs, send no workspaces. Send 
 
 For a person who already has boards in Cardigan, make nothing twice. Send changes to what is there, beside or in place of new workspaces: one propose_changes draft for each workspace, each change with a `why`. fetch "kinds:<board id>" lists every kind of change with its fields.
 
-<!-- guide version 7288b39bc3 -->
+<!-- guide version 9bfbc26ceb -->
 
 # guide:pattern-core-work
 
