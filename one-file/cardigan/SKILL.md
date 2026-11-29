@@ -294,7 +294,7 @@ When to use it: What one import to Cardigan can hold, what Cardigan refuses, and
 - People on a card must already be members. You cannot invite anyone.
 - You cannot share a board, make a dashboard or make a rule in what you send now. Do not promise them in the chat. Offer one at a later update, when it fits.
 - Nothing is on a board until the person approves it in Cardigan. They cannot approve a new workspace from the chat.
-- A person who signed up on their own can have a workspace drafted only after they confirm their email address. You cannot see whether they have, so do not ask. If Cardigan refuses `workspace.create` because their address is not confirmed, send nothing more. Tell them in one message to press Confirm my address in Cardigan's email, or Send again in the notice on any Cardigan page, and to say when they have. Then send the same layout again, with no new questions.
+- A person who signed up on their own may not have confirmed their email address yet. You cannot see whether they have, so do not ask. Send the layout as usual. Cardigan holds the draft until they confirm, and asks them in a notice on every page. Tell them in one line that their boards wait for them to press Confirm my address in Cardigan's email, or Send again in the notice on any Cardigan page.
 - A board's custom AI instructions are four short lines, and the person's own instructions are two. Together a board's lines hold at most 350 words.
 - The hourly check runs every hour inside the days and hours the person chooses. Shorter hours give fewer checks.
 - Team only hides a card from people outside the workspace, such as a guest. It hides nothing from a teammate. Which teammates can open a board is set for each board, by the person, after they approve.
@@ -345,7 +345,7 @@ For a person who joined a workspace someone else runs, send no workspaces. Send 
 
 For a person who already has boards in Cardigan, make nothing twice. Send changes to what is there, beside or in place of new workspaces: one propose_changes draft for each workspace, each change with a `why`. fetch "kinds:<board id>" lists every kind of change with its fields.
 
-<!-- guide version 3ec243ae23 -->
+<!-- guide version 54c259fc4f -->
 
 # guide:pattern-core-work
 
