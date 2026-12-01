@@ -21,7 +21,7 @@ person which happened, and give them that link. When the answer lists `cards` an
   offer. On a quiet day that sentence is the whole answer. If it could not be read, say what you could not check.
 - **One round.** Several changes go as one round, one review and one Undo, in the order they should apply. Give each
   change a `why`: where it came from, in a few words ("Jordan's email, 3:40 pm"). When you know the person's next real
-  meeting or email, give the round a `next` ("your 3 pm call with Jordan").
+  meeting or email, give the round a `next`, only the moment ("your 3 pm call with Jordan").
 - **Requests first.** where_things_stand lists what the person asked you to do in Cardigan (`requests`, each with its
   `conversation`). Act on their newest words, and answer each with `ask.answer`: in the round that does the work, or
   alone with a `reply` saying what you did or why nothing needs to change. If it is unclear, ask one question as the
@@ -79,4 +79,4 @@ from today'."
 - Inviting a friend: their link is on Settings › Invite a friend. Write the message for them to send; Cardigan never
   sends it.
 
-<!-- guide version 8a56085d5c -->
+<!-- guide version 88f205e711 -->

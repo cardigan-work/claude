@@ -16,7 +16,7 @@ In Claude Code: `/plugin marketplace add cardigan-work/claude`, then `/plugin in
 type `claude mcp add --transport http cardigan https://app.getcardigan.com/api/v1/mcp`, then `/mcp`, choose
 *cardigan*, then *Authenticate*.
 
-Then, in a new chat, say *Set up my Cardigan*, or type `/cardigan:start`.
+Then, in a new chat, say *Set up Cardigan*, or type `/cardigan:start`.
 
 ### In Grok
 
@@ -28,7 +28,7 @@ To keep the guides in Grok anyway, use the skill file:
 2. In a Grok chat, add the file as a skill.
 3. In a Grok Bot, ask the bot to save the file's text as a private skill.
 
-Then say *Set up my Cardigan*.
+Then say *Set up Cardigan*.
 
 To keep your boards current on a schedule, ask Grok to set up Cardigan's hourly check: an Automation in a chat, or a routine in a Bot. Cardigan tells your Grok Bots apart by the name each gives itself, so each can lead. They share one hourly check.
 

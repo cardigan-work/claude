@@ -1,11 +1,11 @@
 ---
 name: start
-description: "Sets up Cardigan with a new person in one chat: gathers how they work, agrees a layout and sends Cardigan one import for them to approve. Use when the person says \"Set up my Cardigan\", asks to set up Cardigan or their first boards, or has no board of their own in Cardigan yet."
+description: "Sets up Cardigan with a new person in one chat: gathers how they work, agrees a layout and sends Cardigan one import for them to approve. Use when the person says \"Set up Cardigan\", asks to set up Cardigan or their first boards, or has no board of their own in Cardigan yet."
 ---
 
 <!-- Written by npm run plugin:build from app/lib/mcp/guides/start.ts. Edit the guide there. -->
 
-Set up my Cardigan: my first boards, from my own work. Use the Cardigan connector. Show me what you find before you draft anything.
+Set up Cardigan: my first boards, from my own work. Use the Cardigan connector. Show me what you find before you draft anything.
 
 # Setting up Cardigan with a new person
 
@@ -49,7 +49,7 @@ Fill in these lines, and write nothing outside them.
 - **They want it built now.** Stop asking and build from what you have. Say what you assumed. Something you read that clashes with a date they care about goes on the board as a card, not left out.
 - **A date is missing.** Make the card with no date. Never make a card that only asks the person for a date.
 - **The talk wanders.** Come back to the goal.
-- **They joined a workspace someone else runs.** Build no workspace and no board. Read the boards they can open, without asking which exist. In your first answer after reading, tell them which cards there look like theirs, by board, and leave everyone else's cards out. Also list the work you found in what you may read, such as their calendar, that has no card. With their yes, put their name on their cards, and add the missing work as cards on the board it belongs to. Say which work has no board yet. Ask one question in each message, the two settings included. Set up their own AI instructions, by that name, and their two settings. In the close, say what waits for their yes in Cardigan: their name on those cards, and any new cards. They have no boards to approve.
+- **They joined a workspace someone else runs.** Build no workspace and no board in it. If they want their own set up, that is a new workspace of their own: run the chat above for it, never in the one they joined. Read the boards they can open, without asking which exist. In your first answer after reading, tell them which cards there look like theirs, by board, and leave everyone else's cards out. Also list the work you found in what you may read, such as their calendar, that has no card. With their yes, put their name on their cards, and add the missing work as cards on the board it belongs to. Say which work has no board yet. Ask one question in each message, the two settings included. Set up their own AI instructions, by that name, and their two settings. In the close, say what waits for their yes in Cardigan: their name on those cards, and any new cards. They have no boards to approve.
 - **You cannot run a scheduled task.** You said so at the start. Do not ask about the hourly check. If they push back, answer once, with one small routine: when they open you, they say "Update my boards from today", and you bring every board up to date in one go and show what moved. Cardigan's morning email, with what is due, is their reminder. If they raise it again, answer with one line, "Understood. The hourly check stays off, and 'Update my boards from today' covers it.", and go on. Leave it out of the layout. In the close, say "The hourly check is off." and nothing more about it. Give no cause you have not checked.
 - **They already have boards.** Tidy what is there. Make nothing twice.
 - **They came back in a new chat.** Ask Cardigan what is left with where_things_stand, which answers `setup` (what is done and what is left), and pick up there. If nothing was sent yet, say that you kept nothing from the earlier chat. Then read what you can again, and ask only what is still missing.
@@ -65,4 +65,4 @@ Fill in these lines, and write nothing outside them.
 - Tie nothing you will do to a day of the week.
 - Use each part you can give a reason for, and leave the rest out. A milestone that repeats a card's due date is not a reason.
 
-<!-- guide version 402e8cbb13 -->
+<!-- guide version d4f4241b60 -->

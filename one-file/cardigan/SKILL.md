@@ -25,7 +25,7 @@ person which happened, and give them that link. When the answer lists `cards` an
   offer. On a quiet day that sentence is the whole answer. If it could not be read, say what you could not check.
 - **One round.** Several changes go as one round, one review and one Undo, in the order they should apply. Give each
   change a `why`: where it came from, in a few words ("Jordan's email, 3:40 pm"). When you know the person's next real
-  meeting or email, give the round a `next` ("your 3 pm call with Jordan").
+  meeting or email, give the round a `next`, only the moment ("your 3 pm call with Jordan").
 - **Requests first.** where_things_stand lists what the person asked you to do in Cardigan (`requests`, each with its
   `conversation`). Act on their newest words, and answer each with `ask.answer`: in the round that does the work, or
   alone with a `reply` saying what you did or why nothing needs to change. If it is unclear, ask one question as the
@@ -83,13 +83,13 @@ from today'."
 - Inviting a friend: their link is on Settings › Invite a friend. Write the message for them to send; Cardigan never
   sends it.
 
-<!-- guide version 8a56085d5c -->
+<!-- guide version 88f205e711 -->
 
 # guide:start
 
-When to use it: Sets up Cardigan with a new person in one chat: gathers how they work, agrees a layout and sends Cardigan one import for them to approve. Use when the person says "Set up my Cardigan", asks to set up Cardigan or their first boards, or has no board of their own in Cardigan yet.
+When to use it: Sets up Cardigan with a new person in one chat: gathers how they work, agrees a layout and sends Cardigan one import for them to approve. Use when the person says "Set up Cardigan", asks to set up Cardigan or their first boards, or has no board of their own in Cardigan yet.
 
-Set up my Cardigan: my first boards, from my own work. Use the Cardigan connector. Show me what you find before you draft anything.
+Set up Cardigan: my first boards, from my own work. Use the Cardigan connector. Show me what you find before you draft anything.
 
 # Setting up Cardigan with a new person
 
@@ -133,7 +133,7 @@ Fill in these lines, and write nothing outside them.
 - **They want it built now.** Stop asking and build from what you have. Say what you assumed. Something you read that clashes with a date they care about goes on the board as a card, not left out.
 - **A date is missing.** Make the card with no date. Never make a card that only asks the person for a date.
 - **The talk wanders.** Come back to the goal.
-- **They joined a workspace someone else runs.** Build no workspace and no board. Read the boards they can open, without asking which exist. In your first answer after reading, tell them which cards there look like theirs, by board, and leave everyone else's cards out. Also list the work you found in what you may read, such as their calendar, that has no card. With their yes, put their name on their cards, and add the missing work as cards on the board it belongs to. Say which work has no board yet. Ask one question in each message, the two settings included. Set up their own AI instructions, by that name, and their two settings. In the close, say what waits for their yes in Cardigan: their name on those cards, and any new cards. They have no boards to approve.
+- **They joined a workspace someone else runs.** Build no workspace and no board in it. If they want their own set up, that is a new workspace of their own: run the chat above for it, never in the one they joined. Read the boards they can open, without asking which exist. In your first answer after reading, tell them which cards there look like theirs, by board, and leave everyone else's cards out. Also list the work you found in what you may read, such as their calendar, that has no card. With their yes, put their name on their cards, and add the missing work as cards on the board it belongs to. Say which work has no board yet. Ask one question in each message, the two settings included. Set up their own AI instructions, by that name, and their two settings. In the close, say what waits for their yes in Cardigan: their name on those cards, and any new cards. They have no boards to approve.
 - **You cannot run a scheduled task.** You said so at the start. Do not ask about the hourly check. If they push back, answer once, with one small routine: when they open you, they say "Update my boards from today", and you bring every board up to date in one go and show what moved. Cardigan's morning email, with what is due, is their reminder. If they raise it again, answer with one line, "Understood. The hourly check stays off, and 'Update my boards from today' covers it.", and go on. Leave it out of the layout. In the close, say "The hourly check is off." and nothing more about it. Give no cause you have not checked.
 - **They already have boards.** Tidy what is there. Make nothing twice.
 - **They came back in a new chat.** Ask Cardigan what is left with where_things_stand, which answers `setup` (what is done and what is left), and pick up there. If nothing was sent yet, say that you kept nothing from the earlier chat. Then read what you can again, and ask only what is still missing.
@@ -149,7 +149,7 @@ Fill in these lines, and write nothing outside them.
 - Tie nothing you will do to a day of the week.
 - Use each part you can give a reason for, and leave the rest out. A milestone that repeats a card's due date is not a reason.
 
-<!-- guide version 402e8cbb13 -->
+<!-- guide version d4f4241b60 -->
 
 # guide:setting-up-cardigan
 
@@ -307,7 +307,7 @@ Projects, columns, cards, due dates, labels, custom fields, milestones, checklis
 
 Send what you built with propose_additions, in this order. Leave out what you do not use.
 
-1. **Each workspace:** `workspace.create`, alone in its draft, with its `name` and a `from`: what you read, in a few words ("14 emails and 6 meetings"). Put your one line on who this is set up for in the draft's `summary`. The answer gives back the new `workspaceId`. The workspaces of one send are approved together, in one approval.
+1. **Each workspace:** `workspace.create`, alone in its draft, with its `name` and a `from`: what you read, in a few words ("14 emails and 6 meetings"), never why the workspace exists. Add a `next`, only the moment ("your 3 pm call with Jordan"). Put your one line on who this is set up for in the draft's `summary`. The answer gives back the new `workspaceId`. The workspaces of one send are approved together, in one approval.
 2. **Each board:** `board.from_file`, with that `workspaceId` and a `file` in the shape below. Send the boards straight after their workspace, without waiting for a go-ahead. Cardigan adds each board to its workspace's draft, so the person approves a workspace and its boards in one approval, in Cardigan.
 3. **The person's own part:** `person` on the first `workspace.create`, with `howIWork`, `askFirst` ("Nothing yet" when they gave none), `approval` (`review`, `big` or `full`) and `hourlyCheck` (`{ "days": "weekdays", "from": "08:00", "to": "18:00" }`; leave it out when you cannot run it). Each line holds at most 300 characters. They are saved when the person approves. If a workspace went first, send them with `person.set_up`, alone in its draft: they join the waiting workspace.
 
@@ -345,7 +345,7 @@ For a person who joined a workspace someone else runs, send no workspaces. Send 
 
 For a person who already has boards in Cardigan, make nothing twice. Send changes to what is there, beside or in place of new workspaces: one propose_changes draft for each workspace, each change with a `why`. fetch "kinds:<board id>" lists every kind of change with its fields.
 
-<!-- guide version 54c259fc4f -->
+<!-- guide version 01d9035850 -->
 
 # guide:pattern-core-work
 

@@ -5,7 +5,7 @@ you share with see where things stand. This package teaches it how to work with 
 
 ## What it does
 
-- **Sets up your first boards from your own work.** In a new chat, say *Set up my Cardigan*. Claude offers to read your
+- **Sets up your first boards from your own work.** In a new chat, say *Set up Cardigan*. Claude offers to read your
   email and calendar from the last two weeks, your calendar only, or what you tell it. It shows you what it found,
   asks a few questions about the gaps, and lays out a board for each client or line of work for you to approve.
 - **Works with your connection to Cardigan.** Connect *Cardigan* under Claude's Connectors and sign in to your Cardigan
@@ -17,12 +17,12 @@ you share with see where things stand. This package teaches it how to work with 
   offers, and it sets up a task that checks Cardigan every hour on weekdays from 8:00 to 18:00, so what you
   ask there is picked up within the hour. You change the days and hours in Cardigan, on Settings › AI. Claude runs it
   as a scheduled task, which needs a paid plan. Grok runs it as an Automation in a chat or a routine in a Grok Bot.
-- **Ready-made requests**, in the **/** menu of a chat and of Claude Code: *Set up my Cardigan*, *Catch me up*,
+- **Ready-made requests**, in the **/** menu of a chat and of Claude Code: *Set up Cardigan*, *Catch me up*,
   *Update my boards from today* and *Tidy a board*.
 
 ## Set up in one chat
 
-Say *Set up my Cardigan* to Claude. It runs one chat of about five minutes, asks one round of questions, and sends Cardigan everything at once for you to approve in one visit.
+Say *Set up Cardigan* to Claude. It runs one chat of about five minutes, asks one round of questions, and sends Cardigan everything at once for you to approve in one visit.
 
 ## In Grok
 

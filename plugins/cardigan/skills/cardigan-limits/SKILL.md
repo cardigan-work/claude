@@ -28,7 +28,7 @@ Projects, columns, cards, due dates, labels, custom fields, milestones, checklis
 
 Send what you built with propose_additions, in this order. Leave out what you do not use.
 
-1. **Each workspace:** `workspace.create`, alone in its draft, with its `name` and a `from`: what you read, in a few words ("14 emails and 6 meetings"). Put your one line on who this is set up for in the draft's `summary`. The answer gives back the new `workspaceId`. The workspaces of one send are approved together, in one approval.
+1. **Each workspace:** `workspace.create`, alone in its draft, with its `name` and a `from`: what you read, in a few words ("14 emails and 6 meetings"), never why the workspace exists. Add a `next`, only the moment ("your 3 pm call with Jordan"). Put your one line on who this is set up for in the draft's `summary`. The answer gives back the new `workspaceId`. The workspaces of one send are approved together, in one approval.
 2. **Each board:** `board.from_file`, with that `workspaceId` and a `file` in the shape below. Send the boards straight after their workspace, without waiting for a go-ahead. Cardigan adds each board to its workspace's draft, so the person approves a workspace and its boards in one approval, in Cardigan.
 3. **The person's own part:** `person` on the first `workspace.create`, with `howIWork`, `askFirst` ("Nothing yet" when they gave none), `approval` (`review`, `big` or `full`) and `hourlyCheck` (`{ "days": "weekdays", "from": "08:00", "to": "18:00" }`; leave it out when you cannot run it). Each line holds at most 300 characters. They are saved when the person approves. If a workspace went first, send them with `person.set_up`, alone in its draft: they join the waiting workspace.
 
@@ -66,4 +66,4 @@ For a person who joined a workspace someone else runs, send no workspaces. Send 
 
 For a person who already has boards in Cardigan, make nothing twice. Send changes to what is there, beside or in place of new workspaces: one propose_changes draft for each workspace, each change with a `why`. fetch "kinds:<board id>" lists every kind of change with its fields.
 
-<!-- guide version 54c259fc4f -->
+<!-- guide version 01d9035850 -->
