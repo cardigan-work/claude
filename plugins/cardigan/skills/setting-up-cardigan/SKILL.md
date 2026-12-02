@@ -40,7 +40,7 @@ Checklist or cards. A checklist when one person does the steps in one go and nob
 
 Dates. A due date only where a real date exists: the client's, an event's, a filing deadline. A board full of made-up dates teaches people to ignore them.
 
-The board's instructions. Write what a new teammate's AI must know to work here. Say what one card is, who moves cards where and what Done means. Say what to ask a person about, and what never to do. Write them as rules to follow. Under 350 words; the guide for the person's kind of customer is a good start.
+The board's instructions. Write what a new teammate's AI must know to work here. Say what one card is, what each column means, what Done means and who to ask. Never write a rule: a line sent with a new board is refused if it holds "ask", "never" or "always"; rules go in the person's own instructions. Under 350 words; the guide for the person's kind of customer is a good start.
 
 Systems outside Cardigan. When the work lives partly in a CRM, an inbox or a shared drive, give the board a link field to the record there, so each card points at it. On setting up, ask once which of those systems you are connected to.
 
@@ -128,4 +128,4 @@ The groups follow the six levels of the person's Path.
 - **Let it run.** Automations, scheduled rules, running a rule on cards already there, handing a card to an AI, several AIs.
 - **Power user.** Keyboard shortcuts, changing many cards at once, History and Undo, exporting a board, keys and webhooks.
 
-<!-- guide version 5d8b928091 -->
+<!-- guide version 22cb6ab93e -->

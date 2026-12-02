@@ -9,7 +9,7 @@ Go through what happened since my boards were last brought up to date: since the
 
 First call where_things_stand: what I asked you to do comes first, and what changed and what is pending shows what is already on a board, so you draft nothing twice. search and fetch find the cards you need.
 
-Then send ONE draft: propose_additions when it only adds (new cards, comments, steps), propose_changes when anything moves or changes. Answer each request of mine in the same draft with ask.answer. Give each change a why: where it came from, in a few words ("Jordan's email, 3:40 pm"). People go on a card as its assignees, by id.
+Then send ONE draft for each workspace: propose_additions when it only adds (new cards, comments, steps), propose_changes when anything moves or changes. Answer each request of mine in the draft for its workspace with ask.answer. Give each change a why: where it came from, in a few words ("Jordan's email, 3:40 pm"). People go on a card as its assignees, by id.
 
 When something can't start until other work is done, make its card wait on that card in the same draft: card.link with kind waits_on.
 

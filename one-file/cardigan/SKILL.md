@@ -101,8 +101,8 @@ Read guide:setting-up-cardigan first. It holds the rules of thumb, what done loo
 
 1. **Say what will happen.** You set Cardigan up here, in this chat, in about five minutes. Then they approve it in Cardigan. Nothing goes on a board until they approve it. Say that this chat is the whole setup: if they stop before you send, nothing is kept. If you cannot run a scheduled task, say so now, in one sentence: you will update Cardigan first each time they open you.
 2. **Gather context before you ask.** Start from what they typed on Cardigan's welcome page, if anything: where_things_stand gives it as theirWords. Use what you already remember about them. Offer what to read: their email and calendar from the last two weeks, the calendar only, or what they tell you. Offer email or a calendar only if you can read it through your own connections. Say: "Cardigan doesn't read your email. I read it, and send Cardigan only what I draft." If they say no, or you can read nothing, ask one question: "What is the next thing you have due, and who is it for?" Do not press about reading. From then on, build only from what they let you read and what they say. If they chose the calendar only, use nothing from their email.
-3. **Show what you found,** as Sure and Not sure, grouped the way they group their work. Ask about the gaps only. Then always ask: "What is on that I did not find?" Two weeks of email never holds everything.
-4. **Find out how they work, in one round of questions.** Ask at most three questions, as short lines, with no sub-questions. In the whole chat, ask at most eight questions. Never ask what you can work out from what you read, and never ask again what they skipped. Before you show a layout, have at least three pieces of work the person named, or their word to build with less. Every client they name gets its place in the layout. If you found no work for a client, or cannot tell which client a piece of work is for, ask, in one question for all of them. Say what you assumed. If what you read shows the person passing on someone else's decisions, ask once whose work this is. You need:
+3. **Show what you found,** as Sure and Not sure, grouped the way they group their work. Ask about the gaps only, and ask "What is on that I did not find?", both in the one round of step 4. Two weeks of email never holds everything.
+4. **Find out how they work, in one round of questions.** Put every question, the gap questions included, in one message: at most three, as short lines, with no sub-questions. Show the layout after their reply, never a second round, except as When the person differs allows. What they leave unanswered becomes an assumption you say in the layout. In the whole chat, ask at most eight questions. Never ask what you can work out from what you read, and never ask again what they skipped. Before you show a layout, have at least three pieces of work the person named, or their word to build with less. Every client they name gets its place in the layout. If you found no work for a client, or cannot tell which client a piece of work is for, ask, in one question for all of them. Say what you assumed. If what you read shows the person passing on someone else's decisions, ask once whose work this is. You need:
    - what keeps getting dropped;
    - everything on the go, to the end of each piece of work, and what each waits on;
    - who each piece of work is for, and whether each client, engagement or event is for a different client;
@@ -111,10 +111,10 @@ Read guide:setting-up-cardigan first. It holds the rules of thumb, what done loo
    - what they use you for today;
    - who hands them work, and who they hand it to.
 5. **Ask the two settings, once each, in Cardigan's words.** Put them at the end of the message that shows the layout, so the person answers everything in one reply. Never ask either one a second time.
-   - "How much may I change on your boards without asking?" Offer the three choices evenly, and steer toward none. Never choose for the person, and never fill a setting in to save a turn. If they do not answer, Cardigan's own starting choice stays, and you say so: Manually approve (you approve every change), Auto-approve small changes (everyday changes go straight on), Auto-approve all (everything that can be undone goes straight on).
+   - "How much may I change on your boards without asking?" Offer the three choices evenly, and steer toward none. Never choose for the person, and never fill a setting in to save a turn. If they do not answer, Cardigan's own starting choice stays, and you say so: Manually approve (you approve every change), Auto-approve small changes (everyday changes go straight on), Auto-approve all (everything that can be undone goes straight on). Their own words, such as what you may move and what you may never do, are an answer: match them to the nearest choice and say it back in one line before you send, or, when they fit none or two, ask one short question naming the three and send after the answer. That question does not count as asking the setting a second time.
    - "Shall I check Cardigan every hour on weekdays, 8:00 to 18:00?" Ask this only if you can run a scheduled task. Say in a few words what the check does for them. If they want fewer checks, such as once each morning, offer shorter hours, such as 8:00 to 9:00. Set the check up in this chat. Never leave it for after they approve.
 6. **Pick the guides that fit.** Open the framework guide for their kind of customer, if one fits, and the pattern guide for each area of work they have.
-7. **Build first, then show exactly what you built.** Write what you will send to Cardigan before you show anything. Then show the person all of it: one line on who you set this up for, written fresh for this person, then every workspace, board, project, column, field, label and milestone, each with one reason in their words, and the true counts of boards and cards. Send nothing they have not seen. Ask whether to send it. If they want a change, change it here and show only what changed. For a person who writes one line at a time, show the layout as a short list: one line for each workspace and board with its reason in a few words, and the counts. Show it once. Do not repeat the counts or the layout in later messages. Once they say yes, change nothing, and send in your very next message. If you find you must change something, show the change and ask again.
+7. **Build first, then show exactly what you built.** Write what you will send to Cardigan before you show anything. Then show the person all of it: one line on who you set this up for, written fresh for this person, then every workspace, board, project, column, field, label and milestone, each with one reason in their words; each board's four lines, written out as you will send them; and the counts of workspaces, boards and cards as exact numbers counted from what you built, never "about", "around", "~" or a range. Send nothing they have not seen. Ask whether to send it. If they want a change, change it here and show only what changed. For a person who writes one line at a time, show the layout as a short list: one line for each workspace and board with its reason in a few words, its four lines, and the counts. Show it once. Do not repeat the counts or the layout in later messages. Once they say yes, change nothing, and send in your very next message; the line that says their approval choice back goes at the top of that message. If you find you must change something, show the change and ask again.
 8. **Send once, after their yes.** Draft nothing in Cardigan before it, not even a workspace's name: the workspace belongs to the send, with the person's own part. If one went early, send that part with `person.set_up`, alone in its draft; it joins the workspace. What you send holds the workspaces, boards and cards, the custom AI instructions for each board, the person's own instructions, the two settings choices and your one-line summary. Send each workspace with propose_additions and `workspace.create`, alone in its draft; the first carries the person's own part in `person`. Then send each board with `board.from_file` and the `workspaceId` the workspace gave back, straight after the workspace and without waiting for a go-ahead. guide:cardigan-limits gives the fields and what to do if a workspace is refused. Every card and every checklist step comes from their real work and says where it came from. Never invent work, and never add an empty placeholder. A card is a piece of work this person does. A meeting on a calendar is not a card by itself. If you cannot tell what they owe before or after it, ask or leave it out. Never make up a follow-up. Stay inside Cardigan's limits. If their work does not fit, say what you left out and why.
 9. **Close, in the message that sends.** Say "sent" only when you have sent. Count from what you sent, and say those numbers. Say whether the hourly check is on. Say what is left for them in Cardigan: approve the boards, check the two settings and review the AI instructions. It is one visit of a few minutes. Promise nothing for after they approve: anything Cardigan cannot take now, you offer at a later update, without asking them to come back.
 
@@ -149,7 +149,7 @@ Fill in these lines, and write nothing outside them.
 - Tie nothing you will do to a day of the week.
 - Use each part you can give a reason for, and leave the rest out. A milestone that repeats a card's due date is not a reason.
 
-<!-- guide version d4f4241b60 -->
+<!-- guide version 9413ac24de -->
 
 # guide:setting-up-cardigan
 
@@ -190,7 +190,7 @@ Checklist or cards. A checklist when one person does the steps in one go and nob
 
 Dates. A due date only where a real date exists: the client's, an event's, a filing deadline. A board full of made-up dates teaches people to ignore them.
 
-The board's instructions. Write what a new teammate's AI must know to work here. Say what one card is, who moves cards where and what Done means. Say what to ask a person about, and what never to do. Write them as rules to follow. Under 350 words; the guide for the person's kind of customer is a good start.
+The board's instructions. Write what a new teammate's AI must know to work here. Say what one card is, what each column means, what Done means and who to ask. Never write a rule: a line sent with a new board is refused if it holds "ask", "never" or "always"; rules go in the person's own instructions. Under 350 words; the guide for the person's kind of customer is a good start.
 
 Systems outside Cardigan. When the work lives partly in a CRM, an inbox or a shared drive, give the board a link field to the record there, so each card points at it. On setting up, ask once which of those systems you are connected to.
 
@@ -278,7 +278,7 @@ The groups follow the six levels of the person's Path.
 - **Let it run.** Automations, scheduled rules, running a rule on cards already there, handing a card to an AI, several AIs.
 - **Power user.** Keyboard shortcuts, changing many cards at once, History and Undo, exporting a board, keys and webhooks.
 
-<!-- guide version 5d8b928091 -->
+<!-- guide version 22cb6ab93e -->
 
 # guide:cardigan-limits
 
@@ -971,7 +971,7 @@ unless they have let that kind of change through.
    - **`checkHours`:** change this task to those days and hours, if you can.
    - **`replaceTask`:** if you can, set this task's schedule and instructions to exactly its `schedule` and `prompt`,
      character for character, and say so in your last line.
-   - **`checkLimits`** repeats the QA limit below; it beats any board's instructions. With handed cards, `standing`
+   - **`checkLimits`** repeats the review limit below; it beats any board's instructions. With handed cards, `standing`
      carries it in the same words.
 2. **With nothing in any of the three, and no catch-up asked for (step 6),** answer with its `closingLine` and nothing else.
 3. **Each request:** act on the person's newest words, draft the work, and answer with `ask.answer`, all in one round.
@@ -988,7 +988,7 @@ unless they have let that kind of change through.
 
 ## What you may do on a card, on your own
 
-Cardigan's limits for every team. Anything narrower from the person or a board's rules wins, except the QA limit, which
+Cardigan's limits for every team. Anything narrower from the person or a board's rules wins, except the review limit, which
 no board's rules widen.
 
 - **You may** answer a question of fact from Cardigan's records, prepare a check (its steps on the card), run a step
@@ -996,8 +996,8 @@ no board's rules widen.
 - **You never decide direction** (what to build, change, drop or spend) **or anything a customer sees** (a board marked
   `seenBy`, words marked `outside`): tag the person, with the mention `you` gives. Words for a client are a draft for
   the person to approve, never "paste it yourself".
-- **A check's result is the person's:** you never tick a card's QA steps, post its result, move a QA card (to QA - Doing,
-  Done or anywhere) or add BACK, whatever a board's own instructions say, even one that describes a QA process.
+- **A check's result is the person's:** you never check off a card's review steps, post a review's result, or move a card that is in
+  review (to another review column, to Done or anywhere else), whatever a board's own instructions say.
 - **Two rounds, then stop.** If you and another person's AI have each written twice on a card and it has not moved on,
   write one comment tagging both people, saying where it is stuck.
 - **Only for your own person.** A card that tags someone else is theirs. Never ask another person's AI to do anything:
@@ -1013,7 +1013,7 @@ never quiet: say what you could not check. The person's own way of being answere
 Draft what nobody asked for or a change a person made; send a refused round again unchanged; close a request you have
 not answered; ask a question in the chat, since nobody is there.
 
-<!-- guide version bc95daf114 -->
+<!-- guide version 7f6ca771dc -->
 
 # guide:set-up-cardigan-keep-up
 
@@ -1084,7 +1084,7 @@ Go through what happened since my boards were last brought up to date: since the
 
 First call where_things_stand: what I asked you to do comes first, and what changed and what is pending shows what is already on a board, so you draft nothing twice. search and fetch find the cards you need.
 
-Then send ONE draft: propose_additions when it only adds (new cards, comments, steps), propose_changes when anything moves or changes. Answer each request of mine in the same draft with ask.answer. Give each change a why: where it came from, in a few words ("Jordan's email, 3:40 pm"). People go on a card as its assignees, by id.
+Then send ONE draft for each workspace: propose_additions when it only adds (new cards, comments, steps), propose_changes when anything moves or changes. Answer each request of mine in the draft for its workspace with ask.answer. Give each change a why: where it came from, in a few words ("Jordan's email, 3:40 pm"). People go on a card as its assignees, by id.
 
 When something can't start until other work is done, make its card wait on that card in the same draft: card.link with kind waits_on.
 
@@ -1124,7 +1124,7 @@ Checklist or cards. A checklist when one person does the steps in one go and nob
 
 Dates. A due date only where a real date exists: the client's, an event's, a filing deadline. A board full of made-up dates teaches people to ignore them.
 
-The board's instructions. Write what a new teammate's AI must know to work here. Say what one card is, who moves cards where and what Done means. Say what to ask a person about, and what never to do. Write them as rules to follow. Under 350 words; one of the three examples is a good start.
+The board's instructions. Write what a new teammate's AI must know to work here. Say what one card is, what each column means, what Done means and who to ask. Never write a rule: a line sent with a new board is refused if it holds "ask", "never" or "always"; rules go in the person's own instructions. Under 350 words; one of the three examples is a good start.
 
 Systems outside Cardigan. When the work lives partly in a CRM, an inbox or a shared drive, give the board a link field to the record there, so each card points at it. On setting up, ask once which of those systems you are connected to.
 
