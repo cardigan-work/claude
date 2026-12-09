@@ -74,9 +74,10 @@ from today'."
 - The hourly check, and what a teammate's AI may do on its own: guide:keep-cardigan-current. Setting it up: guide:set-up-cardigan-keep-up.
 - Their first boards: guide:start. where_things_stand says `noBoardsYet` while they have none of their own.
 - When the person asks you to test their Cardigan connection: fetch `connection`. It says which workspaces this connection reaches and what to fix; tell them in a line or two.
+- Settings, who is on a board or workspace, Trash: fetch `settings`, `people:<id>`, `trash:<workspace id>`; the draft index names kinds.
 - Feedback to the Cardigan team: `feedback.send` alone in a round (`kind`: idea, improvement, bug or question; `text`
   in their words; `page`). It goes at once. Replies come to their Cardigan notifications.
 - Inviting a friend: their link is on Settings › Invite a friend. Write the message for them to send; Cardigan never
   sends it.
 
-<!-- guide version 88f205e711 -->
+<!-- guide version 30f6e4e8ab -->
