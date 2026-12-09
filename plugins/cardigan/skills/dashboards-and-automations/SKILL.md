@@ -17,7 +17,7 @@ description: "Make a Cardigan dashboard or automation from the person's words, s
    team" is `shared: true`, which everyone in the workspace sees.
 4. To share one of their own, or make it private again, draft `dashboard.update` with `shared`. One someone else made
    stays theirs: say who made it.
-5. "Which cards are behind that number?" is fetch `dashboard:<id>:<widget id>`, the list the figure opens. Add `:<segment>` for one bar or slice.
+5. "Which cards are behind that number?" is fetch `dashboard:<id>:<widget id>`, the figure's list; add `:<segment>` for one bar, slice or `:overdue`.
 6. `dashboard.delete` (to Trash for 30 days), `dashboard.restore` and `dashboard.add_guest` (with `email`, for
    someone outside the workspace) each take `workspaceId` and `dashboardId`.
 
@@ -55,4 +55,4 @@ Acme board"):
    or a new card, with propose_additions. It waits for them like any draft, unless they let comments through.
 3. If this app has no scheduled tasks, say so, and offer to write it whenever they ask.
 
-<!-- guide version 3b326db615 -->
+<!-- guide version 86508a93d0 -->
