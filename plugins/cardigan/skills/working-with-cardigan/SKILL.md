@@ -31,7 +31,7 @@ person which happened, and give them that link. When the answer lists `cards` an
   on #412") and offer to handle them. Act on one only when they say so.
 - **A teammate's question for them.** Passing it on with `card.ask`, send `relays` with the teammate's comment id.
   Their answer is then posted under that comment as a reply, so the teammate and their AI read it.
-- **The hourly check:** when `hourlyCheck` has `state` "off", offer it once, in a line, after the work, with its `hours`: "Want me
+- **The AI Check in:** when `hourlyCheck` has `state` "off", offer it once, in a line, after the work, with its `hours`: "Want me
   to check Cardigan every hour on weekdays, 8:00 to 18:00? What you ask there is then picked up within the hour." When it
   is "stopped", say it has not run since `lastRunAt`, and offer to set it up again.
 - **Work cheaply.** Every answer comes out of the person's AI plan. A search result's title is the card's whole line;
@@ -71,7 +71,7 @@ from today'."
 
 - Taking a card and doing its work: guide:take-a-card.
 - A board someone outside the team sees, Team only cards, and files: guide:sharing-and-files.
-- The hourly check, and what a teammate's AI may do on its own: guide:keep-cardigan-current. Setting it up: guide:set-up-cardigan-keep-up.
+- The AI Check in, and what a teammate's AI may do alone: guide:keep-cardigan-current. Setting it up: guide:set-up-cardigan-keep-up.
 - Their first boards: guide:start. where_things_stand says `noBoardsYet` while they have none of their own.
 - When the person asks you to test their Cardigan connection: fetch `connection`. It says which workspaces this connection reaches and what to fix; tell them in a line or two.
 - Settings, who is on a board or workspace, Trash: fetch `settings`, `people:<id>`, `trash:<workspace id>`; the draft index names kinds.
@@ -80,4 +80,4 @@ from today'."
 - Inviting a friend: their link is on Settings › Invite a friend. Write the message for them to send; Cardigan never
   sends it.
 
-<!-- guide version 30f6e4e8ab -->
+<!-- guide version 8b57586820 -->

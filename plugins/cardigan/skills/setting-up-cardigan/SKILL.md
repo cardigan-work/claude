@@ -66,7 +66,7 @@ Offer the ones that fit the person's day.
 
 Crawl, walk and run are three steps in how much the person hands to AIs. Cardigan helps them get more from the AI they already use. Ask how they use AI today, and offer the next step when they are ready.
 
-- **Crawl.** You keep Cardigan current from their day. Each change waits for their yes, until they choose which kinds of change may go through on their own, in Settings › AI. Keeping Cardigan current needs the hourly check, a scheduled task in their AI that does not start on its own. When they want you to keep Cardigan current, set it up with them (guide:set-up-cardigan-keep-up). Then show them where to find it later: Turn on the hourly check, on their AI's row in Settings › AI.
+- **Crawl.** You keep Cardigan current from their day. Each change waits for their yes, until they choose which kinds of change may go through on their own, in Settings › AI. Keeping Cardigan current needs the AI Check in, a scheduled task in their AI that does not start on its own. When they want that, set it up with them (guide:set-up-cardigan-keep-up). Then show them where to find it later: Turn on the AI Check in, on their AI's row in Settings › AI.
 - **Walk.** They hand cards to you: Hand to on an open card, or the A key. Show them that the card says you have it, that you can ask a question on it, and that they can see your draft, send it back or accept it. guide:take-a-card says how you work a card you are handed.
 - **Run.** They work with several AIs, including other people's. They could connect more than one AI and choose which one takes cards first. They could hand a card to a teammate's AI, with that teammate's yes. AI agents could do a share of the work, each agent's card with a person as its owner, and a person reviewing the work before Done.
 
@@ -122,10 +122,10 @@ Each holds only what is particular to that kind of customer. If none fits, the r
 The groups follow the six levels of the person's Path.
 
 - **Get set up.** Workspaces, boards, projects, cards, columns, custom fields, labels, checklists, importing a board, connecting an AI.
-- **Keep it current.** The hourly check, reviewing an AI's drafts, letting everyday changes through, due dates and reminders, Home.
+- **Keep it current.** The AI Check in, reviewing an AI's drafts, letting everyday changes through, due dates and reminders, Home.
 - **Work together.** Inviting people, roles and board access, sharing a board with a guest, Team-only cards, comments and @mentions, notifications, approval for bigger changes, a board's custom AI instructions.
 - **See ahead.** Dashboards, milestones, the Timeline, cost and budget, cards that wait on others, saved views, grouping by person, printing to PDF.
 - **Let it run.** Automations, scheduled rules, running a rule on cards already there, handing a card to an AI, several AIs.
 - **Power user.** Keyboard shortcuts, changing many cards at once, History and Undo, exporting a board, keys and webhooks.
 
-<!-- guide version 22cb6ab93e -->
+<!-- guide version f98883fc38 -->

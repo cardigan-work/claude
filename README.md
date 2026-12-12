@@ -30,7 +30,7 @@ To keep the guides in Grok anyway, use the skill file:
 
 Then say *Set up Cardigan*.
 
-To keep your boards current on a schedule, ask Grok to set up Cardigan's hourly check: an Automation in a chat, or a routine in a Bot. Cardigan tells your Grok Bots apart by the name each gives itself, so each can lead. They share one hourly check.
+To keep your boards current on a schedule, ask Grok to set up Cardigan's AI Check in: an Automation in a chat, or a routine in a Bot. Cardigan tells your Grok Bots apart by the name each gives itself, so each can lead. They share one AI Check in.
 
 ## Keep it current
 

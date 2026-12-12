@@ -1,6 +1,6 @@
 ---
 name: set-up-cardigan-keep-up
-description: "Set up a scheduled task that keeps the person's Cardigan up to date on its own, checking every hour on their days and hours. Use when the person asks you to keep Cardigan up to date, check Cardigan regularly or every hour, work on Cardigan without being reminded, or keep up on its own, or says yes when you offer the hourly check."
+description: "Set up a scheduled task that keeps the person's Cardigan up to date on its own, checking every hour on their days and hours. Use when the person asks you to keep Cardigan up to date, check Cardigan regularly or every hour, work on Cardigan without being reminded, or keep up on its own, or says yes when you offer the AI Check in."
 ---
 
 <!-- Written by npm run plugin:build from app/lib/mcp/guides/set-up-cardigan-keep-up.ts. Edit the guide there. -->
