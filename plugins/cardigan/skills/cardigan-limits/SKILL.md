@@ -9,7 +9,6 @@ description: "What one import to Cardigan can hold, what Cardigan refuses, and t
 
 ## Limits
 
-- A person can have at most 10 workspaces.
 - A workspace can take at most 20 boards in one import.
 - One import can hold at most 5,000 cards.
 - People on a card must already be members. You cannot invite anyone.
@@ -66,4 +65,4 @@ For a person who joined a workspace someone else runs, send no workspaces. Send 
 
 For a person who already has boards in Cardigan, make nothing twice. Send changes to what is there, beside or in place of new workspaces: one propose_changes draft for each workspace, each change with a `why`. fetch "kinds:<board id>" lists every kind of change with its fields.
 
-<!-- guide version 80442f5e41 -->
+<!-- guide version 4f661c1639 -->
